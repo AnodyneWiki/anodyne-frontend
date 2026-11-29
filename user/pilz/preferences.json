@@ -243,8 +243,10 @@
       "Effects": [
         "{xeff 'stimulation'}; very helpful aginst ADHD",
         "{xeff 'motivation-enhancement'}",
-        "sometimes {xeff 'sleepiness'}; caffeine while using {sub 'Methylphenidate'} helps against that",
         "{sev 'light'} {xeff 'decreased-libido'} or  {xeff 'increased-libido'}"
+      ],
+      "Adverse": [
+        "sometimes {xeff 'sleepiness'}; caffeine while using {sub 'Methylphenidate'} helps against that"
       ],
       "Notes": [
         "Good ADHD-Medication",
@@ -254,6 +256,7 @@
       "Sources": [
         "German pharmacy: Kinecteen 18mg tablets",
         "German pharmacy: Kinecteen 27mg tablets",
+        "German pharmacy: Kinecteen 54mg tablet",
         "German pharmacy: Medikinet 5 mg tablets",
         "German pharmacy: Medikinet retard 5mg capsules",
         "German pharmacy: Medikinet retard 10mg capsules",
@@ -471,12 +474,16 @@
         },
         {
           "Name": "Smoked"
+        },
+        {
+          "Name": "sublingual"
         }
       ],
       "Effects": ["cooling sensation", "reduces smoking irritation"]
     },
     {
       "Name": "Cocaine",
+      "Salts": [ "hydrochloride"],
       "Routes": [
         {
           "Name": "insufflated",
@@ -492,9 +499,10 @@
         "{sev 'moderate'} {xeff 'wakefulness'}",
         "{sev 'moderate'} {xeff 'motivation-enhancement'}",
         "{sev 'light'} {xeff 'increased-libido'}",
+        "{sev 'light'} {xeff 'depression-reduction'}",
         "{xeff 'mouth-numbing'}"
       ],
-      "Adverse": ["{sev 'moderate'} {xeff 'compulsive-redosing'}"],
+      "Adverse": ["{sev 'moderate'} {xeff 'compulsive-redosing'}", "crash after using higher doses"],
       "Notes": [
         "comedown is a bit annoying",
         "not worth the high cost in europe",
@@ -524,10 +532,10 @@
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "500-3000mg"
+          "Dosage": "0.5-3g"
         }
       ],
-      "Effects": ["{xeff 'stimulation'}"],
+      "Effects": ["{xeff 'stimulation'}", "{sev 'light'} {xeff 'focus enhancement'}"],
       "Adverse": ["{xeff 'paranoia'}", "{xeff 'anxiety'}"],
       "Notes": ["Not worth it to binge it"],
       "Sources": ["German Amazon", "Bulk Preworkout Dope max"]
@@ -540,7 +548,7 @@
           "Dosage": "1mg"
         }
       ],
-      "Sources": ["Bulk Preworkout Dope max"]
+      "Sources": ["Bulk Preworkout Dope max", "various supplements"]
     },
     {
       "Name": "Levacecarnine",
@@ -558,10 +566,10 @@
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "400mg"
+          "Dosage": "100-400mg"
         }
       ],
-      "Sources": ["German Amazon"]
+      "Sources": ["German Amazon: L-theanin"]
     },
     {
       "Name": "Arginine oxoglurate",
@@ -613,8 +621,7 @@
           "Dosage": "500mg"
         }
       ],
-      "Sources": ["Bulk Preworkout Dope max"],
-      "Notes": ["pink Himalayan salt"]
+      "Sources": ["Bulk Preworkout Dope max", "supermarket: table salt"]
     },
     {
       "Name": "Panax ginseng",
@@ -796,7 +803,7 @@
         "{sev 'moderate'} {xeff 'sedation'}",
         "{sev 'moderate'} {xeff 'thought-deceleration'}"
       ],
-      "Adverse": ["{sev 'strong'} {xeff 'nausea'}", "{wkp 'Vomiting'}"],
+      "Adverse": ["{sev 'strong'} {xeff 'nausea'}", "{wkp 'Vomiting'}", "burning sensation on the injection site"],
       "Notes": [
         "Very {sev 'strong'} {xeff 'nausea'}, even multiple hours after the ingestion"
       ],
@@ -911,6 +918,9 @@
         "{sev 'moderate'} {xeff 'anxiety-suppression'}",
         "{sev 'light'} {xeff 'sedation'}; less than other benzos",
         "{sev 'light'} {xeff 'sleepiness'}"
+      ],
+      "Adverse": [
+        "{sev 'light'} {xeff 'compulsive-redosing'}"
       ],
       "Sources": ["Galenika Rivotril 2mg Tablet"],
       "Notes": ["Higher abuse potential than other benzos"]
@@ -1283,14 +1293,15 @@
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "50mg"
+          "Dosage": "50-100mg"
         }
       ],
       "Effects": [
-        "{sev 'light'}/{sev 'moderate'} {xeff 'sedation'}",
-        "{sev 'light'} {xeff 'cognitive-euphoria'}"
+        "{sev 'light'} {xeff 'sedation'}",
+        "{sev 'light'} {xeff 'cognitive-euphoria'}",
+        "lactation"
       ],
-      "Notes": ["didn't expect this to be this compfy"],
+      "Notes": ["didn't expect this to be this comfy"],
       "Sources": ["Amisulprid PUREN 100 mg"]
     },
     {
@@ -1300,6 +1311,17 @@
           "Name": "oral",
           "Dosage": "1mg"
         }
+      ],
+      "Effects": [
+        "{sev 'moderate'} {xeff 'sedation'}",
+        "{xeff 'sleepiness'}",
+        "{sev 'light'} {xeff 'cognitive-euphoria'}"
+      ],
+      "Adverse": [
+        "{sev 'light'} {xeff 'motivation-suppression'}"
+      ],
+      "Notes": [
+        "was pretty comfy in the first few hours; but even after sleeping for 8h there is {xeff 'motivation-suppression'} present"
       ],
       "Sources": ["Risperidon Aurobindo 1 mg tablets"]
     },

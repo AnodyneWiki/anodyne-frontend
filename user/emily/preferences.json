@@ -1439,8 +1439,7 @@
     },
     {
       "Name": "Valerian",
-      "Composite": true,
-      "Notes": ["Unsure about the effects"]
+      "Composite": true
     },
     {
       "Name": "Magnesium",
@@ -1462,19 +1461,59 @@
       "Sources": ["NL RC Vendor: 5-MeO-DMT"]
     },
     {
-      "Name": "Loperamide"
+      "Name": "Loperamide",
+      "Routes": [
+        {
+          "Name": "oral"
+        }
+      ]
     },
     {
-      "Name": "Menthol"
+      "Name": "Menthol",
+      "Routes": [
+        {
+          "Name": "sublingual"
+        },
+        {
+          "Name": "inhaled"
+        },
+        {
+          "Name": "smoked"
+        }
+      ]
     },
     {
-      "Name": "Sulfamethoxazole"
+      "Name": "Sulfamethoxazole",
+      "Routes": [
+        {
+          "Name": "oral"
+        }
+      ]
     },
     {
-      "Name": "Trimethoprim"
+      "Name": "Trimethoprim",
+      "Routes": [
+        {
+          "Name": "oral"
+        }
+      ]
     },
     {
-      "Name": "Metocin"
+      "Name": "Metocin",
+      "Routes": [
+        {
+          "Name": "oral"
+        }
+      ]
+    },
+    {
+      "Name": "Risperidone",
+      "Routes": [
+        {
+          "Name": "oral",
+          "Dosage": "1mg"
+        } 
+      ]
     }
   ]
 }
