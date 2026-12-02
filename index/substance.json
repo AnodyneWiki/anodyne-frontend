@@ -4823,6 +4823,6 @@
     { "Title": "Trimethoprim", "Classes": ["Antibiotic"] },
     { "Title": "Sulfamethoxazole", "Classes": ["Antibiotic"] },
     { "Title": "Risperidone", "Classes": ["Antipsychotic"] },
-    { "Title": "Pipamperone", "Classes": [ "Antipsychotic"] }
+    { "Title": "Pipamperone", "Classes": ["Antipsychotic"] }
   ]
 }

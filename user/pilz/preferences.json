@@ -483,7 +483,7 @@
     },
     {
       "Name": "Cocaine",
-      "Salts": [ "hydrochloride"],
+      "Salts": ["hydrochloride"],
       "Routes": [
         {
           "Name": "insufflated",
@@ -502,7 +502,10 @@
         "{sev 'light'} {xeff 'depression-reduction'}",
         "{xeff 'mouth-numbing'}"
       ],
-      "Adverse": ["{sev 'moderate'} {xeff 'compulsive-redosing'}", "crash after using higher doses"],
+      "Adverse": [
+        "{sev 'moderate'} {xeff 'compulsive-redosing'}",
+        "crash after using higher doses"
+      ],
       "Notes": [
         "comedown is a bit annoying",
         "not worth the high cost in europe",
@@ -535,7 +538,10 @@
           "Dosage": "0.5-3g"
         }
       ],
-      "Effects": ["{xeff 'stimulation'}", "{sev 'light'} {xeff 'focus enhancement'}"],
+      "Effects": [
+        "{xeff 'stimulation'}",
+        "{sev 'light'} {xeff 'focus enhancement'}"
+      ],
       "Adverse": ["{xeff 'paranoia'}", "{xeff 'anxiety'}"],
       "Notes": ["Not worth it to binge it"],
       "Sources": ["German Amazon", "Bulk Preworkout Dope max"]
@@ -804,7 +810,11 @@
         "{sev 'moderate'} {xeff 'sedation'}",
         "{sev 'moderate'} {xeff 'thought-deceleration'}"
       ],
-      "Adverse": ["{sev 'strong'} {xeff 'nausea'}", "{wkp 'Vomiting'}", "burning sensation on the injection site"],
+      "Adverse": [
+        "{sev 'strong'} {xeff 'nausea'}",
+        "{wkp 'Vomiting'}",
+        "burning sensation on the injection site"
+      ],
       "Notes": [
         "Very {sev 'strong'} {xeff 'nausea'}, even multiple hours after the ingestion"
       ],
@@ -920,9 +930,7 @@
         "{sev 'light'} {xeff 'sedation'}; less than other benzos",
         "{sev 'light'} {xeff 'sleepiness'}"
       ],
-      "Adverse": [
-        "{sev 'light'} {xeff 'compulsive-redosing'}"
-      ],
+      "Adverse": ["{sev 'light'} {xeff 'compulsive-redosing'}"],
       "Sources": ["Galenika Rivotril 2mg Tablet"],
       "Notes": ["Higher abuse potential than other benzos"]
     },
@@ -1310,8 +1318,8 @@
       "Indication": "Suicidal breakdowns",
       "Routes": [
         {
-         "Name": "oral",
-         "Dosage": "20mg"
+          "Name": "oral",
+          "Dosage": "20mg"
         }
       ],
       "Effects": [
@@ -1321,9 +1329,7 @@
         "{sev 'light'} sleep quality improvement",
         "quiet comfy but made me lazy"
       ],
-      "Sources": [
-        "Pipamperon HEXAL 40 mg tablets"
-      ]
+      "Sources": ["Pipamperon HEXAL 40 mg tablets"]
     },
     {
       "Name": "Risperidone",
@@ -1339,9 +1345,7 @@
         "{xeff 'sleepiness'}",
         "{sev 'light'} {xeff 'cognitive-euphoria'}"
       ],
-      "Adverse": [
-        "{sev 'light'} {xeff 'motivation-suppression'}"
-      ],
+      "Adverse": ["{sev 'light'} {xeff 'motivation-suppression'}"],
       "Notes": [
         "was pretty comfy in the first few hours; but even after sleeping for 8h there is {xeff 'motivation-suppression'} present"
       ],
