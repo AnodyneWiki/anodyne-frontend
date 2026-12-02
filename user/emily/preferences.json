@@ -1514,6 +1514,15 @@
           "Dosage": "1mg"
         } 
       ]
+    },
+    {
+      "Name": "Lysergic acid fluorodiethylamide",
+      "Routes": [
+        {
+          "Name": "sublingual",
+          "Dosage": "200μg"
+        }
+      ]
     }
   ]
 }

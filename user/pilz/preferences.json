@@ -777,7 +777,8 @@
       ],
       "Adverse": [
         "{sev 'light'} {xeff 'nausea'}",
-        "{wkp 'Sleep_paralysis'}; only once, had {sev 'strong'} {xeff 'anxiety'} and couldn't move my body, but it was over after a few minutes. Unsure if this was caused by Kratom"
+        "{wkp 'Sleep_paralysis'}; only once, had {sev 'strong'} {xeff 'anxiety'} and couldn't move my body, but it was over after a few minutes. Unsure if this was caused by Kratom",
+        "bitter taste"
       ],
       "Notes": [
         "One of my favorite substances for having sex",
@@ -1305,7 +1306,28 @@
       "Sources": ["Amisulprid PUREN 100 mg"]
     },
     {
+      "Name": "Pipamperone",
+      "Indication": "Suicidal breakdowns",
+      "Routes": [
+        {
+         "Name": "oral",
+         "Dosage": "20mg"
+        }
+      ],
+      "Effects": [
+        "{sev 'light'} {xeff 'sedation'}",
+        "{sev 'light'} {xeff 'sleepiness'}",
+        "very {sev 'light'} {xeff 'cognitive-euphoria'}",
+        "{sev 'light'} sleep quality improvement",
+        "quiet comfy but made me lazy"
+      ],
+      "Sources": [
+        "Pipamperon HEXAL 40 mg tablets"
+      ]
+    },
+    {
       "Name": "Risperidone",
+      "Indication": "Suicidal breakdowns",
       "Routes": [
         {
           "Name": "oral",
@@ -1493,7 +1515,9 @@
       ],
       "Sources": [
         "Venlafaxin Aurobindo 75mg XR capsules",
-        "crushed AAA Pharma Velafaxin 225mg XR OROS tablets"
+        "crushed AAA Pharma Velafaxin 225mg XR OROS tablets",
+        "AAA Pharma Velafaxin 75mg XR OROS tablets",
+        "Velafaxin heuman 150mg capsules"
       ]
     },
     {
@@ -1956,6 +1980,15 @@
         {
           "Name": "sublingual",
           "Dosage": "50μg"
+        }
+      ]
+    },
+    {
+      "Name": "Lysergic acid fluorodiethylamide",
+      "Routes": [
+        {
+          "Name": "sublingual",
+          "Dosage": "200-600μg"
         }
       ]
     },
