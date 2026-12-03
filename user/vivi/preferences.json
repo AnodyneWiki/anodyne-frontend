@@ -1,4 +1,4 @@
-{
+
   "Title": "vivi",
   "Name": [
     "vivi"
@@ -210,26 +210,80 @@
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "10-30mg"
+          "Dosage": "3-30mg",
+          "Onset": "30 minutes",
+          "Comeup": "60 minutes",
+          "Peak": "6 hours",
+          "Offset": "3 hours",
+          "Duration": "10 hours"
         }
-      ]
+      ],
+      "Sources": [
+          "Pharma prescription"
+      ],
+      "Indication": [
+          "no sleep :( https://youtu.be/QXcFpVUoiaI?si=jONDOgqVwsPhrmxN"
+      ],
+      "Effects": [
+          "{sev 'hard'} {xeff 'sedation'}",
+          "{xeff 'dizziness'}",
+          "{xeff 'motor-control-loss'}",
+          "{xeff 'amnesia'}",
+          "{xeff 'disinhibition'}",
+          "{xeff 'libido-suppression'}"
+      ],
+       "Notes": [
+         "10-30mg dosage while hospitalized",
+         "Like Bromazepam, but disgusting",
+         "Title of an amazing song by fellow benzo addict singer Ten-56"
+       ]
     },
     {
       "Name": "Fentanyl",
       "Routes": [
         {
-          "Name": "transdermal",
-          "Dosage": "100.0µg"
+          "Name": "intravenous",
+          "Dosage": "100.0µg",
+          "Onset": "5 secondes",
+          "Comeup": "0.5 minutes",
+          "Peak": "1-4 hours",
+          "Offset": "3 hours"
         }
-      ]
+      ],
+      "Sources": [
+          "Pharma prescribed"
+      ],
+      "Effects": [
+          "{sev 'hard'} {xeff 'euphoria'}",
+          "{xeff 'dizziness'}",
+          "{xeff 'amnesia'}",
+      ],
+       "Notes": [
+         "3 Times already cuz of surgery"
+         ]
     },
     {
       "Name": "Hexahydrocannabinol",
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "10.0mg"
+          "Dosage": "10.0mg",
+          "Duration": "Around 4 hours"
         }
+      ],
+      "Sources": [
+          "Research-chemical-vendor Netherlands"
+      ],
+      "Indication": [
+          "{xeff 'Anxiety'}"
+      ],
+      "Effects": [
+          "{sev 'light'} {xeff 'anxiety-suppression'}",
+          "{xeff 'appetite-enhancement'}"
+      ],
+      "Notes": [
+        "Gummy bears",
+        "Possibly a Placebo"
       ]
     },
     {
@@ -243,6 +297,30 @@
           "Name": "insufflated",
           "Dosage": "5-160mg"
         }
+      ]
+    },
+        {
+      "Name": "Lidocaine",
+      "Routes": [
+        {
+          "Name": "subcutaneous",
+          "Dosage": "1mg"
+        }
+      ],
+      "Sources": [
+          "Pharma prescribed"
+      ],
+      "Indication": [
+          "{xeff 'local anesthesia'}"
+      ],
+      "Effects": [
+          "{sev 'light'} {xeff 'tactile-suppression'}",
+          "{xeff 'nausea'}",
+          "{xeff 'pain-relief'}"
+      ],
+      "Notes": [
+        "Reconstuctive surgery of left median tendon",
+        "Also that one time i was to scared to get a piercing"
       ]
     },
     {
@@ -270,20 +348,65 @@
           "Name": "oral",
           "Dosage": "1.9mg"
         }
-      ]
+      ],
+      "Sources": [
+          "Pharma OTC"
+      ],
+      "Indication": [
+          "no sleep :( https://youtu.be/XoQ7Z2SmsUs?si=USWJsLcXDX_GHquZ"
+      ],
+      "Effects": [
+          "{sev 'light'} {xeff 'sedation'}",
+
+      ],
+       "Notes": [
+         "My favorite placebo, along with paracetamol",
+       ]
     },
     {
       "Name": "Methylphenidate",
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "5-40mg"
+          "Dosage": "5-40mg",
+          "Onset": "30 minutes",
+          "Comeup": "45 minutes",
+          "Peak": "3 hours",
+          "Offset": "45 minutes",
+          "Duration": "5 hours 30 minutes"
         },
         {
           "Name": "insufflated",
-          "Dosage": "2.5-5mg"
+          "Dosage": "2.5-5mg",
+          "Onset": "2 minutes",
+          "Comeup": "10 minutes",
+          "Peak": "2 hours",
+          "Offset": "30 minutes",
+          "Duration": "3 hours 30 minutes"
         }
-      ]
+      ],
+      "Sources": [
+          "Pharma prescribed"
+      ],
+      "Indication": [
+          "get shit done ig",
+          "{xeff 'appetite-suppression'}"
+      ],
+      "Effects": [
+          "{xeff 'stimulation'}",
+          "{xeff 'appetite-suppression'}",
+          "{sev 'hard'} {xeff 'increased-heart-rate'}",
+          "{xeff 'dehydration'}",
+          "{xeff 'focus-enhancement'}",
+          "{xeff 'wakefulness'}",
+          "{xeff 'thought-acceleration'}",
+          "{xeff 'motivation-enhancement'}"
+      ],
+       "Notes": [
+         "Durations found on empty stomach",
+         "Amazing appetite supressant",
+         "Not AD-HD, just faked it for the good stuff"
+       ]
     },
     {
       "Name": "Morphine",
@@ -310,8 +433,7 @@
           "Dosage": "10-20mg"
         }
       ]
-    },
-    {
+    },    {
       "Name": "Eticyclidone",
       "Routes": [
         {
@@ -320,8 +442,45 @@
         },
         {
           "Name": "oral",
-          "Dosage": "2-8mg"
+          "Dosage": "2-8mg",
+          "Onset": "30 minutes",
+          "Comeup": "30 minutes",
+          "Peak": "90 minutes"
+        },
+        {
+          "Name": "intravenous",
+          "Dosage": "1-10mg",
+          "Onset": "1 - 2 minutes",
+          "Comeup": "2 - 4 minutes",
+          "Peak": "2 - 6 minutes",
+          "Offset": "20 - 300 minutes",
+          "Duration": "30min - 6h"
         }
+      ],
+      "Sources": [
+        "Research-chemical-vendor Netherlands"
+      ],
+      "Indication": [
+          "{wkp 'Human_intelligence'} suppression"
+      ],
+      "Effects": [
+          "{wkp 'Retardation'}",
+          "{xeff 'stimulation'}",
+          "{xeff 'motor-control-loss'}",
+          "{xeff 'perception-of-bodily-lightness'}",
+          "{xeff 'physical-euphoria'}",
+          "{xeff 'pain-relief'}",
+          "{xeff 'nausea'}",
+          "{sev 'moderate'} {xeff 'tactile-suppression'}",
+          "{sev 'moderate'} {xeff 'spontaneous-tactile-sensations'}",
+          "{sev 'moderate'} {xeff 'dizziness'}",
+          "{sev 'strong'} {xeff 'increased-heart-rate'}"
+      ],
+      "Notes": [
+        "Oral durations found on empty stomach",
+        "Effect cited for IV use",
+        "Diluted in 50% Glycerin, 50% Propylene glycol (vape juice)",
+        "Injection aided through the use of a catether"
       ]
     },
     {
@@ -331,7 +490,18 @@
           "Name": "oral",
           "Dosage": "100.0mg"
         }
-      ]
+      ],
+      "Sources": [
+          "My Trans Friend™"
+      ],
+
+      "Effects": [
+          "{sev 'hard'} {xeff 'memory-suppression'}",
+
+      ],
+       "Notes": [
+         "Can't tell you more, I blacked out",
+       ]
     },
     {
       "Name": "Propofol",
@@ -347,9 +517,24 @@
       "Routes": [
         {
           "Name": "intravenous",
-          "Dosage": "560.0µg"
+          "Dosage": "560.0µg",
+          "Onset": "5 secondes",
+          "Comeup": "0.5 minutes",
+          "Peak": "1-4 hours",
+          "Offset": "3 hours"
         }
-      ]
+      ],
+      "Sources": [
+          "Pharma prescribed"
+      ],
+      "Effects": [
+          "{sev 'hard'} {xeff 'euphoria'}",
+          "{xeff 'dizziness'}",
+          "{xeff 'amnesia'}",
+      ],
+       "Notes": [
+         "2 Times already cuz of surgery"
+       ]
     },
     {
       "Name": "Δ-9-tetrahydrocannabinol",
