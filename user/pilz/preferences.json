@@ -16,6 +16,7 @@
       "{wkp 'Pharmacology'}",
       "Psychedelics",
       "{wkp 'Compounding'}",
+      "{wkp 'Psychiatry'}",
       "{wkp 'train'}s",
       "networking",
       "declarative configuration of computers"
@@ -23,16 +24,17 @@
     "Attributes": [
       "{wkp 'asperger syndrome'} (diagnosed {icd 'F84.5'}G); diagnosed as a child",
       "{wkp 'transsexual'} (diagnosed {icd 'F64.0'}G); on HRT since 04/2023",
-      "{wkp 'attention deficit hyperactivity disorder'} (diagnosed {icd 'F90.0'}F); self medicating since 09/2025",
-      "{wkp 'Mixed anxiety–depressive disorder'} (diagnosed {icd 'F41.2'}F)",
+      "{wkp 'attention deficit hyperactivity disorder'} (diagnosed {icd 'F90.0'}V); self medicating since 09/2025",
+      "{wkp 'Mixed anxiety–depressive disorder'} (diagnosed {icd 'F41.2'}V)",
+      "{icd '60.3'}V; i don't think i have a personality disorder but i still got this diagnosed",
       "{wkp 'Social_rejection#Rejection_sensitivity'} (self diagnosed)",
-      "{wkp 'Major_depressive_episode'}, probably {icd 'F33.1'} (since 04/2026); before that {icd 'F33.0'} (since 2022/2023) (self diagnosed), self medicated with {sub 'ketamine'} and {sub 'venlafaxine'}",
+      "{wkp 'Major_depressive_episode'}/{wkp 'Dysthymia'}, diagnosed {icd 'f34.1'}V;, self medicated with {sub 'ketamine'}, {sub 'venlafaxine'}, {sub 'Fluoxetine'}, LSD and various supplements/stimulants",
       "Various sleeping issues ({icd 'G47'}) (self diagnosed); self medicated with {sub 'melatonin'}, {sub 'Magnesium'} bisglycinate, {sub 'Tryptophan'} and other sleep aids",
       "reaccuring {xeff 'suicidal-ideation'} ({icd 'R45.8'}); since ~2024",
       "{wkp 'Self-harm'} (cutting {icd 'X78'}/hitting {icd 'X79'}); since 10/2025; ",
       "Arachnoid cyst, no symptoms ({icd 'G93.0'}, diagnosed in 2019)",
       "{wkp 'Nocturnal_enuresis'} ({icd 'F98.0'}); stopped when got 14",
-      "GI tract issues"
+      "GI tract issues (self diagnosed)"
     ]
   },
   "RoutesOfAdministration": [
@@ -675,6 +677,7 @@
     },
     {
       "Name": "Loperamide",
+      "Salts": ["hydrochloride"],
       "Routes": [
         {
           "Name": "oral",
@@ -704,7 +707,7 @@
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "13mg"
+          "Dosage": "10-13mg"
         }
       ],
       "Effects": [
@@ -1463,6 +1466,19 @@
       "Sources": ["German pharmacy: Finalgon"]
     },
     {
+      "Name": "Fluoxetine",
+      "Indication": "{sub 'venlafaxine'} withdrawal",
+      "Salts": ["hydrochloride"],
+      "Routes": [
+        {
+          "Name": "oral",
+          "Dosage": "20-40mg"
+        }
+      ],
+      "Notes": ["crosstapered from {sub 'venlafaxine'}"],
+      "Sources": ["Fluoxetin 20 1 A Pharma"]
+    },
+    {
       "Name": "Venlafaxine",
       "Indication": [
         "unstable mood",
@@ -1590,7 +1606,7 @@
         "{sev 'light'}/{sev 'moderate'} {xeff 'depression-reduction'}; feeling more active"
       ],
       "Adverse": [
-        "too much sedation",
+        "too much {xeff 'sedation'}",
         "{sev 'moderate'} hangover in the morning",
         "{sev 'strong'} {xeff 'appetite-enhancement'}"
       ],
