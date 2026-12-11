@@ -26,7 +26,7 @@
       "{wkp 'transsexual'} (diagnosed {icd 'F64.0'}G); on HRT since 04/2023",
       "{wkp 'attention deficit hyperactivity disorder'} (diagnosed {icd 'F90.0'}V); self medicating since 09/2025",
       "{wkp 'Mixed anxiety–depressive disorder'} (diagnosed {icd 'F41.2'}V)",
-      "{icd '60.3'}V; i don't think i have a personality disorder but i still got this diagnosed",
+      "{icd 'f60.3'}V; i don't think i have a personality disorder but i still got this diagnosed",
       "{wkp 'Social_rejection#Rejection_sensitivity'} (self diagnosed)",
       "{wkp 'Major_depressive_episode'}/{wkp 'Dysthymia'}, diagnosed {icd 'f34.1'}V;, self medicated with {sub 'ketamine'}, {sub 'venlafaxine'}, {sub 'Fluoxetine'}, LSD and various supplements/stimulants",
       "Various sleeping issues ({icd 'G47'}) (self diagnosed); self medicated with {sub 'melatonin'}, {sub 'Magnesium'} bisglycinate, {sub 'Tryptophan'} and other sleep aids",
@@ -1340,7 +1340,7 @@
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "1mg"
+          "Dosage": "0.5-1mg"
         }
       ],
       "Effects": [
