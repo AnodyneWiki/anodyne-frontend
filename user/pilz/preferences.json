@@ -26,14 +26,14 @@
       "{wkp 'transsexual'} (diagnosed {icd 'F64.0'}G); on HRT since 04/2023",
       "{wkp 'attention deficit hyperactivity disorder'} (diagnosed {icd 'F90.0'}V); self medicating since 09/2025",
       "{wkp 'Mixed anxiety–depressive disorder'} (diagnosed {icd 'F41.2'}V)",
-      "{icd 'f60.3'}V; i don't think i have a personality disorder but i still got this diagnosed",
+      "{wkp 'Borderline_personality_disorder'} diagnosed {icd 'f60.3'}V; i don't think i have a personality disorder but i still got this diagnosed",
       "{wkp 'Social_rejection#Rejection_sensitivity'} (self diagnosed)",
-      "{wkp 'Major_depressive_episode'}/{wkp 'Dysthymia'}, diagnosed {icd 'f34.1'}V;, self medicated with {sub 'ketamine'}, {sub 'venlafaxine'}, {sub 'Fluoxetine'}, LSD and various supplements/stimulants",
+      "{wkp 'Major_depressive_episode'}/{wkp 'Dysthymia'}, diagnosed {icd 'f34.1'}V;, self medicated with {sub 'ketamine'}, {sub 'venlafaxine'},{sub 'Sertraline'}, {sub 'Fluoxetine'}, LSD and various supplements/stimulants",
       "Various sleeping issues ({icd 'G47'}) (self diagnosed); self medicated with {sub 'melatonin'}, {sub 'Magnesium'} bisglycinate, {sub 'Tryptophan'} and other sleep aids",
-      "reaccuring {xeff 'suicidal-ideation'} ({icd 'R45.8'}); since ~2024",
-      "{wkp 'Self-harm'} (cutting {icd 'X78'}/hitting {icd 'X79'}); since 10/2025; ",
-      "Arachnoid cyst, no symptoms ({icd 'G93.0'}, diagnosed in 2019)",
-      "{wkp 'Nocturnal_enuresis'} ({icd 'F98.0'}); stopped when got 14",
+      "reaccuring {xeff 'suicidal-ideation'} ({icd 'R45.8'}); since ~2024 (self diagnosed)",
+      "{wkp 'Self-harm'} (cutting {icd 'X78'}/hitting {icd 'X79'}); since 10/2025; (self diagnosed)",
+      "Arachnoid cyst, no symptoms ({icd 'G93.0'}G, diagnosed in 2019)",
+      "{wkp 'Nocturnal_enuresis'} ({icd 'F98.0'}G); stopped when got 14",
       "GI tract issues (self diagnosed)"
     ]
   },
@@ -94,11 +94,11 @@
     {
       "Name": "Transdermal",
       "Paraphernalia": ["Gel"],
-      "Sites": ["Lower arm"]
+      "Sites": ["Lower arm", "tummy"]
     },
     {
       "Name": "Intramuscular",
-      "Paraphernalia": ["1ml syringe"],
+      "Paraphernalia": ["1ml syringe", "2.5ml syringe"],
       "Sites": ["Vastus lateralis", "Deltoid muscle", "Dorsogluteal"]
     }
   ],
@@ -616,10 +616,10 @@
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "3.4g"
+          "Dosage": "2-5g"
         }
       ],
-      "Sources": ["Bulk Preworkout Dope max"]
+      "Sources": ["Bulk Preworkout Dope max", "German Amazon"]
     },
     {
       "Name": "Sodium chloride",
@@ -1159,11 +1159,15 @@
         },
         {
           "Name": "transdermal"
+        },
+        {
+          "Name": "intramuscular",
+          "Dosage": "30mg"
         }
       ],
       "Effects": ["{xeff 'increased-libido'}"],
       "Notes": [
-        "Consumed daliy since 08-2025",
+        "Consumed (more or less) daliy since 08-2025",
         "might help with breast growth"
       ],
       "DEffects": [
@@ -1322,14 +1326,15 @@
       "Routes": [
         {
           "Name": "oral",
-          "Dosage": "20mg"
+          "Dosage": "20-40mg"
         }
       ],
       "Effects": [
-        "{sev 'light'} {xeff 'sedation'}",
+        "{sev 'moderate'} {xeff 'sedation'}",
         "{sev 'light'} {xeff 'sleepiness'}",
         "very {sev 'light'} {xeff 'cognitive-euphoria'}",
         "{sev 'light'} sleep quality improvement",
+        "cognetive impairment",
         "quiet comfy but made me lazy"
       ],
       "Sources": ["Pipamperon HEXAL 40 mg tablets"]
@@ -1346,11 +1351,13 @@
       "Effects": [
         "{sev 'moderate'} {xeff 'sedation'}",
         "{xeff 'sleepiness'}",
+        "cognetive impairment",
         "{sev 'light'} {xeff 'cognitive-euphoria'}"
       ],
       "Adverse": ["{sev 'light'} {xeff 'motivation-suppression'}"],
       "Notes": [
-        "was pretty comfy in the first few hours; but even after sleeping for 8h there is {xeff 'motivation-suppression'} present"
+        "was pretty comfy in the first few hours; but even after sleeping for 8h there is {xeff 'motivation-suppression'} present",
+        "my prefered antipsychotic"
       ],
       "Sources": ["Risperidon Aurobindo 1 mg tablets"]
     },
@@ -1373,7 +1380,10 @@
         "{sev 'strong'} hangover when taken as a sleep aid",
         "feeling fried and unable to do anything for 18 hours"
       ],
-      "Notes": ["Very effective as a sleep aid"],
+      "Notes": [
+        "Very effective as a sleep aid",
+        "worst antipsychotic ive tried"
+      ],
       "Sources": ["Quetiapin-neuraxpharm 50mg tablets"]
     },
     {
